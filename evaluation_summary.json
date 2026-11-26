@@ -1,0 +1,37 @@
+{
+  "dataset_rows_original": 1005,
+  "duplicate_rows_removed": 5,
+  "rows_after_cleaning": 1000,
+  "feature_count": 16,
+  "training_rows": 800,
+  "testing_rows": 200,
+  "best_model": "Linear Regression",
+  "best_metrics": {
+    "Model": "Linear Regression",
+    "MAE": 1.4952608382625114,
+    "RMSE": 1.9106855319621823,
+    "R2": 0.5679302667890102
+  },
+  "missing_values_before_imputation": {
+    "school": 0,
+    "sex": 0,
+    "age": 0,
+    "studytime": 0,
+    "absences": 0,
+    "attendance_pct": 12,
+    "previous_grade": 12,
+    "past_failures": 0,
+    "parent_education": 0,
+    "internet_access": 12,
+    "school_support": 0,
+    "family_support": 12,
+    "extracurricular_activities": 0,
+    "travel_time_category": 0,
+    "social_activity_level": 0,
+    "health_rating": 0,
+    "final_grade": 0
+  },
+  "mean_final_grade": 14.516,
+  "pass_rate_percent": 95.7,
+  "dataset_note": "Simulated educational dataset, not original UCI/Kaggle records."
+}
